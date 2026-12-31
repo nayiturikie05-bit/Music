@@ -1,0 +1,6 @@
+{
+  "name": "MUSICGENIUS AI",
+  "description": "Global AI music creation platform for multilingual songwriting, arrangement production, Web Audio multitrack editing, stem export, and commercial licensing. YOUR IDEAS. YOUR MUSIC. YOUR WORLD.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
